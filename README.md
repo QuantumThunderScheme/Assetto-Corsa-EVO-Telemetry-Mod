@@ -23,4 +23,4 @@
 ## Download & Releases
 
 Get the latest version of the mod, check out change logs, and access installation instructions on the [Releases Page](../../releases).
-                              
+                               
